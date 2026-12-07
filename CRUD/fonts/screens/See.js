@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Text, View, FlatList, Button } from 'react-native';
+import { Text, View, FlatList, Button, TextInput } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 import { connection as db } from '../../connection/connect.js';
 import { useNavigation } from '@react-navigation/native';
