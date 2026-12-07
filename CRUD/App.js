@@ -23,7 +23,6 @@ export default function App() {
       >
         <nav.Screen name='Register' component={FormClient} options={{ tabBarLabel: "Register" }}/>
         <nav.Screen name='Results' component={ListResults} options={{ tabBarLabel: "List" }}/>
-        <nav.Screen  name='Edit' component={Edit} options={{ tabBarLabel: "Edit" }}/>
       </nav.Navigator>
     </NavigationContainer>
   );

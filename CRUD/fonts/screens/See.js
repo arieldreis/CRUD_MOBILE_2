@@ -55,6 +55,7 @@ export default function See(){
                         borderColor: "#ccc", 
                         width: "80%", padding: 5 }}
                         value={seek}
+                        onChangeText={setSeek}
                     />
                     <Button title='Submit' onPress={() => findData(seek)}/>
                 </View>
